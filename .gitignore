@@ -1,0 +1,12 @@
+# Environnement virtuel
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Fichier de données trop lourd
+Altimetrie_data_Pyrenees_perso/
+alti_La_Réunion/
+
+# IDE / système
+.vscode/

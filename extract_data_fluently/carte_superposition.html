@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_3f9ecd6efd4da7cec8eb3a6ab1764471 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_3f9ecd6efd4da7cec8eb3a6ab1764471" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_3f9ecd6efd4da7cec8eb3a6ab1764471 = L.map(
+                "map_3f9ecd6efd4da7cec8eb3a6ab1764471",
+                {
+                    center: [43.03668844475894, 2.6749841819571047],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a9669533990f02bb59e417830d06c190 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a9669533990f02bb59e417830d06c190.addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+            var rectangle_7aadee1e192ee6bdf1978d4dc0635272 = L.rectangle(
+                [[43.02537518644565, 2.599946510292674], [43.04800170307222, 2.750021853621535]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+            var marker_3cf32916c85840b39be40d5b3026ab37 = L.marker(
+                [43.02537518644565, 2.599946510292674],
+                {
+}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+        var popup_7d0913c1e75973872a9c7722adfb4969 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc87f540b05b70719684d72c21f2a009 = $(`<div id="html_bc87f540b05b70719684d72c21f2a009" style="width: 100.0%; height: 100.0%;">Coin bas-gauche</div>`)[0];
+                popup_7d0913c1e75973872a9c7722adfb4969.setContent(html_bc87f540b05b70719684d72c21f2a009);
+            
+        
+
+        marker_3cf32916c85840b39be40d5b3026ab37.bindPopup(popup_7d0913c1e75973872a9c7722adfb4969)
+        ;
+
+        
+    
+    
+            var marker_05a4bf69cc260c64fd62178c090e6867 = L.marker(
+                [43.04800170307222, 2.599946510292674],
+                {
+}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+        var popup_c1667b92fa81b2244a3b1528961eba7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97e1e7cd7918322aa0d96ee68a1d2b64 = $(`<div id="html_97e1e7cd7918322aa0d96ee68a1d2b64" style="width: 100.0%; height: 100.0%;">Coin haut-gauche</div>`)[0];
+                popup_c1667b92fa81b2244a3b1528961eba7f.setContent(html_97e1e7cd7918322aa0d96ee68a1d2b64);
+            
+        
+
+        marker_05a4bf69cc260c64fd62178c090e6867.bindPopup(popup_c1667b92fa81b2244a3b1528961eba7f)
+        ;
+
+        
+    
+    
+            var marker_3fb119a9e381fe7a909937bae88d121e = L.marker(
+                [43.02537518644565, 2.750021853621535],
+                {
+}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+        var popup_9b749d7baa3a0d620db99028706f860b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d197504c7f08c111d9efcb031be13439 = $(`<div id="html_d197504c7f08c111d9efcb031be13439" style="width: 100.0%; height: 100.0%;">Coin bas-droite</div>`)[0];
+                popup_9b749d7baa3a0d620db99028706f860b.setContent(html_d197504c7f08c111d9efcb031be13439);
+            
+        
+
+        marker_3fb119a9e381fe7a909937bae88d121e.bindPopup(popup_9b749d7baa3a0d620db99028706f860b)
+        ;
+
+        
+    
+    
+            var marker_c2f8c933be053839fc30f664f3f2b050 = L.marker(
+                [43.04800170307222, 2.750021853621535],
+                {
+}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+        var popup_20ab88af4ace3a713a83206b7b8d6147 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_524c491ad64238042a881b63690de12c = $(`<div id="html_524c491ad64238042a881b63690de12c" style="width: 100.0%; height: 100.0%;">Coin haut-droite</div>`)[0];
+                popup_20ab88af4ace3a713a83206b7b8d6147.setContent(html_524c491ad64238042a881b63690de12c);
+            
+        
+
+        marker_c2f8c933be053839fc30f664f3f2b050.bindPopup(popup_20ab88af4ace3a713a83206b7b8d6147)
+        ;
+
+        
+    
+    
+            var rectangle_86bba852dfc13f7bdb035e83d8c28992 = L.rectangle(
+                [[42.89779456986282, 2.3882781346333717], [43.12393766132126, 2.6928686445012056]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+    
+            var rectangle_5eea3fdbe855b160f834133746df6ddd = L.rectangle(
+                [[42.89910091867955, 2.6940580316115854], [43.12437518644565, 2.999846510292674]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_3f9ecd6efd4da7cec8eb3a6ab1764471);
+        
+</script>
+</html>
